@@ -1,0 +1,88 @@
+.results-page-container {
+    background-color: #f4f7f6;
+    min-height: calc(100vh - 70px);
+    width: 100%;
+}
+
+.search-header-bar {
+    background-color: #1e2a47;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.route-title h2 {
+    margin: 0;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.route-title p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #aeb6c7;
+}
+
+.modify-btn {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modify-btn:hover {
+    background-color: white;
+    color: #1e2a47;
+}
+
+.flights-list-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.results-count {
+    color: #555;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.no-flights-box {
+    background: white;
+    padding: 50px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.no-flights-box h3 {
+    color: #1e2a47;
+    margin-bottom: 10px;
+}
+
+.no-flights-box p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.no-flights-box .modify-btn {
+    background-color: #ec5b24;
+    border: none;
+    color: white;
+}
+
+.loading-state {
+    text-align: center;
+    padding: 50px;
+    color: #555;
+    font-weight: bold;
+}

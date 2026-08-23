@@ -1,0 +1,213 @@
+.success-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+.success-card {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.success-icon {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.success-card h2 {
+    color: #2e7d32; /* Green color for success */
+    margin-bottom: 5px;
+    font-size: 28px;
+}
+
+.success-subtitle {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Ticket Styling */
+.ticket-details {
+    background: #f8f9fa;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.ticket-header {
+    background: #e8f5e9;
+    padding: 15px 20px;
+    border-bottom: 1px dashed #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px 8px 0 0;
+}
+
+.ticket-header .status {
+    background: #2e7d32;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.ticket-body {
+    padding: 20px;
+}
+
+.detail-group {
+    margin-bottom: 15px;
+}
+
+.detail-group label {
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.detail-group p {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+    margin: 0;
+}
+
+.flight-info-success {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.route-info-success {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.route-info-success h3 {
+    margin: 0 0 5px 0;
+    color: #1e2a47;
+}
+
+.route-info-success p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: bold;
+    color: #555;
+}
+
+.flight-icon {
+    font-size: 24px;
+    color: #ec5b24;
+}
+
+/* Buttons */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.dashboard-btn, .home-btn {
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+    border: none;
+}
+
+.dashboard-btn {
+    background-color: #ec5b24;
+    color: white;
+}
+
+.home-btn {
+    background-color: white;
+    color: #1e2a47;
+    border: 1px solid #1e2a47;
+}
+
+.dashboard-btn:hover { background-color: #d14b1e; }
+.home-btn:hover { background-color: #f5f5f5; }
+
+/* Container for the seats */
+.airplane-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* A single row of seats */
+.seat-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+/* The Aisle (Walking path down the middle) */
+.aisle {
+    width: 20px;
+}
+
+/* Individual Seat Buttons */
+.seat-btn {
+    width: 35px;
+    height: 40px;
+    border: 1px solid #cbd5e1;
+    background-color: white;
+    color: #475569;
+    border-radius: 6px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hovering over an empty seat */
+.seat-btn:hover:not(.booked):not(.selected) {
+    background-color: #f1f5f9;
+    border-color: #94a3b8;
+    transform: translateY(-2px);
+}
+
+/* When the user clicks a seat */
+.seat-btn.selected {
+    background-color: #ec5b24;
+    color: white;
+    border-color: #ec5b24;
+    box-shadow: 0 4px 10px rgba(236, 91, 36, 0.3);
+    transform: scale(1.1);
+}
+
+/* When a seat is already bought by someone else */
+.seat-btn.booked {
+    background-color: #e2e8f0;
+    color: #94a3b8;
+    border-color: #cbd5e1;
+    cursor: not-allowed;
+    opacity: 0.7;
+}

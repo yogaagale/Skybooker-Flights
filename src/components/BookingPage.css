@@ -1,0 +1,60 @@
+.booking-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.booking-container h2 {
+    color: #1e2a47;
+    margin-bottom: 20px;
+}
+
+.booking-content {
+    display: flex;
+    gap: 30px;
+}
+
+.passenger-form-card, .flight-summary-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.passenger-form-card {
+    flex: 2;
+}
+
+.flight-summary-card {
+    flex: 1;
+    height: fit-content;
+}
+
+.passenger-form-card h3, .flight-summary-card h3 {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.confirm-btn {
+    width: 100%;
+    background-color: #ec5b24;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.confirm-btn:hover {
+    background-color: #d14b1e;
+}
+
+.summary-details p {
+    margin-bottom: 10px;
+    color: #555;
+}
