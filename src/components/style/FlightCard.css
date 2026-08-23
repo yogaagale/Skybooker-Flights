@@ -1,0 +1,135 @@
+/* src/components/FlightCard.css */
+
+.flight-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+  width: 100%;
+  max-width: 900px; /* Limits width for readability */
+}
+
+.flight-card:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+}
+
+/* Left Section: Airline Info */
+.airline-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 25%;
+}
+
+.airline-logo {
+  width: 40px;
+  height: 40px;
+  background-color: #eee;
+  border-radius: 50%; /* Placeholder for logo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #777;
+}
+
+.airline-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: #333;
+}
+
+.flight-number {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Middle Section: Route & Timing */
+.route-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  width: 40%;
+  text-align: center;
+}
+
+.time-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.time {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e2a47;
+}
+
+.city {
+  font-size: 12px;
+  color: #777;
+}
+
+.duration-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+}
+
+.line {
+  height: 2px;
+  width: 100%;
+  background-color: #ddd;
+  position: relative;
+}
+
+.line::after {
+  content: '✈';
+  position: absolute;
+  top: -8px;
+  left: 45%;
+  color: #ec5b24;
+  font-size: 14px;
+}
+
+.duration {
+  font-size: 11px;
+  color: #888;
+  margin-top: 5px;
+}
+
+/* Right Section: Price & Action */
+.price-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 20%;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: 800;
+  color: #ec5b24;
+  margin-bottom: 8px;
+}
+
+.book-btn {
+  background-color: #ec5b24;
+  color: white;
+  border: none;
+  padding: 8px 25px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.book-btn:hover {
+  background-color: #d14b1e;
+}

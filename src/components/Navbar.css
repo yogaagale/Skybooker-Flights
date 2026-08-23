@@ -1,0 +1,138 @@
+/* --- MAIN NAVBAR CONTAINER --- */
+.main-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08); /* Soft shadow below the navbar */
+    z-index: 1000; /* Keeps it above all other content on the page */
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- LOGO STYLING --- */
+.navbar-brand {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-SkyBooker {
+    color: #ec5b24; /* SkyBooker Orange */
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.brand-flights {
+    color: #1e2a47; /* Dark Blue/Black */
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-top: 6px;
+}
+
+/* --- MIDDLE LINKS (Home, Customer Service) --- */
+.navbar-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-links li a {
+    text-decoration: none;
+    color: #1e2a47;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.navbar-links li a:hover {
+    color: #ec5b24;
+}
+
+/* --- RIGHT SIDE: AUTHENTICATION & PROFILE --- */
+.navbar-auth {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Logged Out Buttons */
+.nav-login-btn {
+    text-decoration: none;
+    color: #1e2a47;
+    font-weight: 600;
+    border: 1px solid #ccc;
+    padding: 8px 20px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.nav-login-btn:hover {
+    background: #f8f9fa;
+    border-color: #1e2a47;
+}
+
+.nav-signup-btn {
+    text-decoration: none;
+    color: white;
+    background-color: #ec5b24;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.nav-signup-btn:hover {
+    background-color: #d84a1b;
+}
+
+/* Logged In Buttons */
+.profile-link {
+    text-decoration: none;
+    color: #ec5b24;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 15px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.profile-link:hover {
+    background-color: #fff5f0; /* Very light orange hover effect */
+    text-decoration: none;
+}
+
+.nav-logout-btn {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.nav-logout-btn:hover {
+    background-color: #333;
+}

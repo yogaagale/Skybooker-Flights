@@ -1,0 +1,202 @@
+/* src/components/FlightSearch.css */
+
+/* --- NEW HERO BACKGROUND --- */
+.hero-banner {
+  width: 100%;
+  min-height: 500px; /* Adjust height as needed */
+  background: linear-gradient(rgba(30, 42, 71, 0.6), rgba(30, 42, 71, 0.6)), /* Dark blue overlay */
+              url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=2074&auto=format&fit=crop'); /* Airplane Image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  margin-top: -20px; /* Pulls it up snug against the navbar */
+}
+
+.hero-banner h2 {
+  color: white; /* Make the main title white to contrast with the dark background */
+  font-size: 36px;
+  margin-bottom: 30px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+/* --- UPDATE EXISTING SEARCH CONTAINER --- */
+.search-container {
+  width: 100%;
+  max-width: 1000px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  /* Removed the margin-top and text-align since the hero-banner handles positioning now */
+}
+
+.search-container {
+  width: 100%;
+  max-width: 1200px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin-top: 50px;
+  text-align: center;
+}
+
+.search-container h2 {
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #ec5b24; /* SkyBooker Orange Brand Color */
+}
+
+.search-form {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* Responsive wrap */
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.input-group label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #777;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.search-input {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 250px;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #ec5b24;
+}
+
+.search-btn {
+  background-color: #ec5b24;
+  color: white;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px; /* Aligns with input fields */
+}
+
+.search-btn:hover {
+  background-color: #d14b1e;
+  transform: translateY(-2px);
+}
+
+/* Container for the list of cards */
+.results-section {
+  width: 100%;
+  max-width: 900px;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.no-results {
+  text-align: center;
+  color: #777;
+  margin-top: 50px;
+  font-size: 18px;
+}
+
+/* popular routes */
+
+/* Popular Routes Section */
+.popular-routes-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.popular-routes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.route-card {
+    display: flex;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 15px;
+    align-items: center;
+    gap: 15px;
+    transition: box-shadow 0.2s;
+}
+
+.route-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.route-image {
+    width: 70px;
+    height: 70px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.route-details {
+    flex-grow: 1;
+}
+
+.route-details h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    color: #1e2a47;
+}
+
+.route-destinations {
+    font-size: 13px;
+    color: #666;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.destination-link {
+    color: #2196f3;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.destination-link:hover {
+    text-decoration: underline;
+}
+
+.dot-separator {
+    margin: 0 6px;
+    font-size: 10px;
+    color: #999;
+}
+
+@media (max-width: 992px) {
+    .popular-routes-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .popular-routes-grid { grid-template-columns: 1fr; }
+}

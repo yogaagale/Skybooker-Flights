@@ -1,0 +1,168 @@
+a{
+    color: #2196f3;
+}
+
+.site-footer {
+    background-color: #f8f9fa; /* Very light grey */
+    width: 100%;
+    padding-top: 40px;
+    font-family: inherit;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 60px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Description Text */
+.footer-description {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.blue-link {
+    color: #2196f3;
+    cursor: pointer;
+}
+
+.blue-link:hover {
+    text-decoration: underline;
+}
+
+/* Tabs */
+.footer-tabs {
+    display: flex;
+    gap: 30px;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+    overflow-x: auto;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    font-size: 14px;
+    color: #555;
+    padding: 10px 0;
+    cursor: pointer;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+    transition: all 0.2s;
+}
+
+.tab-btn:hover {
+    color: #2196f3;
+}
+
+.tab-btn.active {
+    color: #2196f3;
+    border-bottom: 2px solid #2196f3;
+}
+
+/* Routes Grid */
+.routes-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 columns just like the screenshot */
+    gap: 15px 10px;
+    margin-bottom: 40px;
+}
+
+.footer-link {
+    color: #666;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-link:hover {
+    color: #ec5b24; /* SkyBooker Orange on hover */
+}
+
+/* Important Links */
+.important-links-section {
+    margin-bottom: 30px;
+}
+
+.section-heading {
+    font-size: 14px;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.important-links-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 15px;
+}
+
+.inline-link {
+    display: inline-block;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    background-color: #f1f2f3;
+    padding: 15px 0;
+    border-top: 1px solid #e0e0e0;
+    font-size: 12px;
+}
+
+.bottom-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.copyright {
+    color: #777;
+}
+
+.utility-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.utility-links li {
+    display: flex;
+    align-items: center;
+}
+
+.utility-links li a {
+    color: #555;
+    text-decoration: none;
+    padding: 0 8px;
+}
+
+.utility-links li a:hover {
+    color: #ec5b24;
+}
+
+/* Add the little dot separator between utility links */
+.utility-links li:not(:last-child)::after {
+    content: "•";
+    color: #aaa;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .routes-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .routes-grid { grid-template-columns: repeat(2, 1fr); }
+    .bottom-flex { flex-direction: column; text-align: center; }
+    .utility-links { justify-content: center; margin-top: 10px; }
+}
